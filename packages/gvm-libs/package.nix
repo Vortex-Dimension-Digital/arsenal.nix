@@ -26,13 +26,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "gvm-libs";
-  version = "23.18.0";
+  version = "23.19.0";
 
   src = fetchFromGitHub {
     owner = "greenbone";
     repo = "gvm-libs";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-C6HOtfAcEZXu8u2GkZKavN/D9XuumKL4TIaoawYl/WU=";
+    hash = "sha256-5M1UsTwfaPgmNgMyEgZBT26w0AgZeTUGo7qsE4lJro4=";
   };
 
   # Dependency warnings should not make downstream OpenVAS updates fail.
