@@ -18,13 +18,13 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "metasploit-framework";
-  version = "6.5.13";
+  version = "6.5.14";
 
   src = fetchFromGitHub {
     owner = "rapid7";
     repo = "metasploit-framework";
     tag = finalAttrs.version;
-    hash = "sha256-1mdXbjbVMPqLI3CxyJlsXAL23BzUbPYaJ/8w3sd103k=";
+    hash = "sha256-h6VXQOWTXe6sqpaIe/vpbm85mHFb2kaNLlDhGQVngOw=";
   };
 
   nativeBuildInputs = [
