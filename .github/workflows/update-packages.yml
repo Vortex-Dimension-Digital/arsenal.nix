@@ -2,7 +2,8 @@ name: Update packages
 
 on:
   schedule:
-    - cron: "15 3 * * *"
+    # Mondays, alongside the weekly flake-input update.
+    - cron: "15 3 * * 1"
   workflow_dispatch:
     inputs:
       package:

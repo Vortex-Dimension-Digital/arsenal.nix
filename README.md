@@ -209,9 +209,9 @@ List the automatically discovered packages with:
 nix run .#update -- --list
 ```
 
-The scheduled workflows check every independent package source and open a pull
-request for each available update. OpenVAS C and Rust outputs update together;
-flake inputs are updated separately each week. Automated pull requests are
+Each week, the scheduled workflows check every independent package source and
+open a pull request for each available update. OpenVAS C and Rust outputs update
+together; flake inputs are updated separately. Automated pull requests are
 verified but are never merged automatically.
 
 ## License
