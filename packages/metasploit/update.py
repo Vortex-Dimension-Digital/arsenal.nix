@@ -46,7 +46,7 @@ def reexec_in_nix_shell() -> None:
     tools = NIX_SHELL_TOOLS
     # `nix shell` puts its tools ahead of the current PATH, so only add
     # nix-update when it is missing. The update app and development shell
-    # provide a patched nix-update that the stock one must not shadow.
+    # provide the flake-pinned nix-update, which the registry's must not shadow.
     if shutil.which("nix-update") is None:
         tools = [*tools, "nix-update"]
     installables = [f"nixpkgs#{tool}" for tool in tools]
