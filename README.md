@@ -36,7 +36,7 @@ packages.
 | [`greenbone-nvt-sync`](packages/greenbone-nvt-sync/package.nix) | Compatibility command for synchronizing Greenbone vulnerability tests | 25.5.0 |
 | [`greenbone-scapdata-sync`](packages/greenbone-scapdata-sync/package.nix) | Compatibility command for synchronizing Greenbone SCAP data | 25.5.0 |
 | [`gvm-libs`](packages/gvm-libs/package.nix) | Libraries module for the Greenbone Vulnerability Management Solution | 23.21.0 |
-| [`httpx`](packages/httpx/package.nix) | Fast and multi-purpose HTTP toolkit | 1.12.0 |
+| [`httpx`](packages/httpx/package.nix) | Fast and multi-purpose HTTP toolkit | 1.13.1 |
 | [`metasploit`](packages/metasploit/package.nix) | Metasploit Framework - a collection of exploits | 6.5.14 |
 | [`naabu`](packages/naabu/package.nix) | Fast SYN/CONNECT port scanner | 2.8.0 |
 | [`nerva`](packages/nerva/package.nix) | Fingerprinting CLI tool for various protocols | 1.94.0 |
