@@ -3,6 +3,7 @@
   stdenv,
   autoPatchelfHook,
   bison,
+  cjson,
   cmake,
   cmakeFlags ? [ ],
   curl,
@@ -70,6 +71,7 @@ stdenv.mkDerivation (finalAttrs: {
   ];
 
   buildInputs = [
+    cjson
     curl
     file
     glib
