@@ -1,9 +1,9 @@
 GIT
   remote: https://github.com/rapid7/metasploit-framework
-  revision: 8c48123e24cfe3db051b70715039cb29c9e6501d
-  ref: refs/tags/6.5.14
+  revision: 1f3a29f9ec8689829bcc75897635480db19b86a9
+  ref: refs/tags/6.5.15
   specs:
-    metasploit-framework (6.5.14)
+    metasploit-framework (6.5.15)
       aarch64
       abbrev
       actionpack (~> 8.1.4.1)
@@ -49,7 +49,7 @@ GIT
       metasploit-concern
       metasploit-credential (>= 6.0.21)
       metasploit-model
-      metasploit-payloads (= 2.0.259)
+      metasploit-payloads (= 2.0.260)
       metasploit_data_models (>= 6.0.15)
       metasploit_payloads-mettle (= 1.0.49)
       mqtt
@@ -173,8 +173,8 @@ GEM
     arel-helpers (2.17.0)
       activerecord (>= 3.1.0)
     aws-eventstream (1.4.1)
-    aws-partitions (1.1316.0)
-    aws-sdk-core (3.274.0)
+    aws-partitions (1.1322.0)
+    aws-sdk-core (3.276.0)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
       aws-sigv4 (~> 1.9)
@@ -183,24 +183,24 @@ GEM
       jmespath (~> 1, >= 1.6.1)
       logger
       rexml (~> 3.4, >= 3.4.2)
-    aws-sdk-ec2 (1.677.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-ec2 (1.681.0)
+      aws-sdk-core (~> 3, >= 3.276.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-ec2instanceconnect (1.89.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-ec2instanceconnect (1.90.0)
+      aws-sdk-core (~> 3, >= 3.276.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-iam (1.170.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-iam (1.172.0)
+      aws-sdk-core (~> 3, >= 3.276.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-kms (1.146.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-kms (1.147.0)
+      aws-sdk-core (~> 3, >= 3.276.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-s3 (1.247.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-s3 (1.248.2)
+      aws-sdk-core (~> 3, >= 3.276.0)
       aws-sdk-kms (~> 1)
       aws-sigv4 (~> 1.5)
-    aws-sdk-ssm (1.238.0)
-      aws-sdk-core (~> 3, >= 3.274.0)
+    aws-sdk-ssm (1.239.0)
+      aws-sdk-core (~> 3, >= 3.276.0)
       aws-sigv4 (~> 1.5)
     aws-sigv4 (1.12.1)
       aws-eventstream (~> 1, >= 1.0.2)
@@ -210,7 +210,7 @@ GEM
     benchmark (0.5.0)
     bigdecimal (3.3.1)
     bindata (2.4.15)
-    bootsnap (1.26.2)
+    bootsnap (1.27.0)
       msgpack (~> 1.5)
     bson (5.2.1)
       base64
@@ -221,7 +221,7 @@ GEM
     concurrent-ruby (1.3.8)
     connection_pool (3.0.3)
     cookiejar (0.3.4)
-    crass (1.0.9)
+    crass (1.0.10)
     csv (3.3.7)
     daemons (1.4.1)
     date (3.4.1)
@@ -230,7 +230,7 @@ GEM
       logger (~> 1.6)
       simpleidn (>= 0.2.1, < 0.4.0)
     domain_name (0.7.20261117)
-    drb (2.2.3)
+    drb (2.3.0)
     ed25519 (1.4.0)
     elftools (2.2.0)
       bindata (>= 2, < 4)
@@ -243,12 +243,12 @@ GEM
     em-socksify (0.3.3)
       base64
       eventmachine (>= 1.0.0.beta.4)
-    erb (6.0.7)
+    erb (6.1.0)
     erubi (1.13.1)
     eventmachine (1.2.7)
     faker (3.8.0)
       i18n (>= 1.8.11, < 2)
-    faraday (2.15.1)
+    faraday (2.16.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -260,7 +260,7 @@ GEM
       eventmachine (>= 0.12.0)
       websocket-driver (>= 0.9.0)
     ffi (1.16.3)
-    fiddle (1.1.8)
+    fiddle (1.1.9)
     filesize (0.2.0)
     forwardable (1.4.0)
     getoptlong (0.2.1)
@@ -283,17 +283,17 @@ GEM
       mutex_m
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    io-console (0.9.5)
-    ipaddr (1.3.1)
+    io-console (0.9.6)
+    ipaddr (1.3.2)
     irb (1.19.0)
       pp (>= 0.6.0)
       prism (>= 1.3.0)
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
-    jmespath (1.6.2)
+    jmespath (1.7.0)
     jsobfu (0.4.2)
       rkelly-remix
-    json (3.2.0)
+    json (3.3.1)
     json_schemer (2.5.0)
       bigdecimal
       hana (~> 1.3)
@@ -304,7 +304,7 @@ GEM
       crass (~> 1.0.2)
       nokogiri (>= 1.19.5)
     lru_redux (1.1.0)
-    mcp (1.13.0)
+    mcp (1.14.0)
       json_schemer (>= 2.4)
     metasm (1.0.6)
     metasploit-concern (5.0.8)
@@ -335,7 +335,7 @@ GEM
       drb
       mutex_m
       railties (>= 7.0, < 9.0)
-    metasploit-payloads (2.0.259)
+    metasploit-payloads (2.0.260)
     metasploit_data_models (6.0.20)
       activerecord (>= 7.0, < 9.0)
       activesupport (>= 7.0, < 9.0)
@@ -353,7 +353,7 @@ GEM
     mime-types (3.7.1)
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
-    mime-types-data (3.2026.1202)
+    mime-types-data (3.2026.1216)
     mini_portile2 (2.8.9)
     minitest (6.1.0)
       drb (~> 2.0)
@@ -364,10 +364,10 @@ GEM
     mustermann (3.1.1)
     mutex_m (0.3.0)
     nessus_rest (0.1.6)
-    net-http (0.10.0)
+    net-http (0.11.1)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
-    net-imap (0.6.8)
+    net-imap (0.6.9)
       date
       net-protocol
     net-ldap (0.21.0)
@@ -375,11 +375,11 @@ GEM
       ostruct
     net-protocol (0.4.0)
       timeout
-    net-sftp (4.2.0)
+    net-sftp (4.2.1)
       net-ssh (>= 5.0.0, < 9.0.0)
     net-smtp (0.5.2)
       net-protocol
-    net-ssh (8.2.0)
+    net-ssh (8.3.0)
       logger
       openssl (>= 3.2.0)
     netrc (0.11.0)
@@ -412,13 +412,13 @@ GEM
       afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
       ttfunk
-    pg (1.7.0)
+    pg (1.7.1)
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0)
+    prism (2.3.0)
     public_suffix (7.1.0)
-    puma (8.1.4)
+    puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -453,7 +453,7 @@ GEM
     rasn1 (0.14.0)
       strptime (~> 0.2.5)
     rb-readline (0.5.5)
-    rbs (4.2.0)
+    rbs (4.3.0)
       logger
       prism (>= 1.6.0)
       tsort
@@ -466,8 +466,8 @@ GEM
       nokogiri
     redcarpet (3.6.1)
     regexp_parser (2.13.4)
-    reline (0.7.0)
-      io-console (~> 0.5)
+    reline (0.8.0)
+      io-console (~> 0.9)
     rest-client (2.1.0)
       http-accept (>= 1.7.0, < 2.0)
       http-cookie (>= 1.0.2, < 2.0)
@@ -528,7 +528,7 @@ GEM
       bigdecimal
     rex-zip (0.1.6)
       rex-text
-    rexml (3.4.5)
+    rexml (3.4.8)
     rinda (0.2.0)
       drb
       forwardable
@@ -583,7 +583,7 @@ GEM
     tzinfo-data (1.2026.6)
       tzinfo (>= 1.0.0)
     unix-crypt (1.3.2)
-    uri (1.1.2)
+    uri (1.1.4)
     useragent (0.16.11)
     warden (1.2.9)
       rack (>= 2.0.9)
@@ -607,7 +607,7 @@ GEM
     xdr (3.0.1)
       activemodel (>= 5.2.0)
       activesupport (>= 5.2.0)
-    xmlrpc (0.3.5)
+    xmlrpc (0.3.6)
       rexml
       webrick
     zeitwerk (2.8.3)
