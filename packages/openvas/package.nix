@@ -34,6 +34,9 @@
   pcre2,
   pkg-config,
   util-linux,
+  # Feed scripts such as the Nmap port scanner wrapper run nmap from PATH.
+  # Without it they do not run, and a scan needs another port scanner.
+  withNmap ? true,
 }:
 
 let
@@ -117,7 +120,7 @@ stdenv.mkDerivation (finalAttrs: {
     runHook postInstall
   '';
 
-  postFixup = ''
+  postFixup = lib.optionalString withNmap ''
     wrapProgram "$out/usr/sbin/openvas" \
       --prefix PATH : ${lib.makeBinPath [ nmap ]}
   '';
