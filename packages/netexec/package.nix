@@ -35,14 +35,14 @@ let
 in
 python.pkgs.buildPythonApplication (finalAttrs: {
   pname = "netexec";
-  version = "1.5.1";
+  version = "1.6.0";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "Pennyw0rth";
     repo = "NetExec";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-BKqBmpA2cSKwC9zX++Z6yTSDIyr4iZVGC/Eea6zoMLQ=";
+    hash = "sha256-sWxhtH8LaCXvc1Uoq2PiXd+ORGT6g2E55qUCiADuLCc=";
   };
 
   pythonRelaxDeps = true;
