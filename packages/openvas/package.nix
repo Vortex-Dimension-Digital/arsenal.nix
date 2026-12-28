@@ -47,13 +47,13 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "openvas-scanner";
-  version = "23.54.0";
+  version = "23.54.2";
 
   src = fetchFromGitHub {
     owner = "greenbone";
     repo = "openvas-scanner";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-r67rGg54IgyCAybxe02YwBrAqYj3BDtkM86rlHWGIrQ=";
+    hash = "sha256-MFDoZP/26mVJLZEGUPV/9J2B51kjlZFubcffqqdH+Ak=";
   };
 
   # Upstream builds with -Wextra -Werror. Current GCC flags comparisons of
